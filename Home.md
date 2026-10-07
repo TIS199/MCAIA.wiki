@@ -9,9 +9,7 @@
 [![Discord](https://img.shields.io/discord/1556741439042490478?label=Discord&logo=discord&logoColor=white)](https://discord.gg/C4anUJdynJ)
 [![License](https://img.shields.io/badge/license-GPL--3.0--only-blue)](https://github.com/TIS199/MCAIA/blob/main/LICENSE)
 
----
 
-## 📚 Wiki
 
 
 # What is MCAIA?

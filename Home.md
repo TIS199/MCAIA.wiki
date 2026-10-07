@@ -13,19 +13,6 @@
 
 ## 📚 Wiki
 
-- [[Home|MCAIA Wiki Home]]
-- [[Installation|Installation & First Setup]]
-- [[Providers|AI Providers & Models]]
-- [[Configuration|Configuration Reference]]
-- [[Permissions|Permissions & Player Mode]]
-- [[Security|Security & Command Guard]]
-- [[Commands|Commands & Usage]]
-- [[Troubleshooting|Troubleshooting]]
-- [[Development|Development & Contributing]]
-
-> This page is designed to work as the main GitHub Wiki page even if you have not created the other pages yet. The links above can become separate wiki pages later.
-
----
 
 # What is MCAIA?
 
